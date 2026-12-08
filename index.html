@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>С днём рождения, мамочка! 💕</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Montserrat:wght@400;600&subset=cyrillic&display=swap">
+<style>
+:root{--pk:#e91e63;--pk2:#f48fb1;--dk:#ad1457;--ink:#5b1a3a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--pk:#e91e63}}
+*,*::before,*::after{box-sizing:inherit;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);overflow:hidden;background:linear-gradient(135deg,#fff 0%,#ffebee 30%,#ffcdd2 60%,#ef9a9a 100%);background-size:400% 400%;animation:bg 12s ease infinite}
+body.dark{background:#111;animation:none}
+body.sky{background:linear-gradient(180deg,#ffd1e3,#c9b6ff 60%,#9ad0ff)}
+@keyframes bg{50%{background-position:100% 50%}}
+.scr{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;overflow:hidden;padding-top:calc(20px + env(safe-area-inset-top,0px))}
+.scr.on{display:flex;animation:in .7s ease}
+@keyframes in{from{opacity:0;transform:scale(.96)}}
+h1,h2{font-family:"Marck Script",cursive;font-weight:400;line-height:1.2}
+.card{background:rgba(255,255,255,.78);backdrop-filter:blur(10px);border:1px solid #fff;border-radius:28px;padding:34px 28px;max-width:640px;width:100%;box-shadow:0 20px 50px rgba(244,143,177,.25)}
+.card h1{font-size:clamp(2.6rem,11vw,4.4rem);background:linear-gradient(45deg,#e91e63,#f48fb1,#e91e63);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:14px}
+.card .sub{font-size:1.25rem;color:var(--dk);margin-bottom:12px}
+.card .msg{font-style:italic;color:#c2185b;margin-bottom:26px}
+.btn{font:600 1.05rem Montserrat,sans-serif;color:#fff;border:0;border-radius:50px;padding:14px 34px;min-height:48px;cursor:pointer;background:linear-gradient(45deg,#e91e63,#f06292);box-shadow:0 10px 26px rgba(233,30,99,.35);transition:transform .2s}
+.btn:hover{transform:translateY(-3px) scale(1.04)}
+.btn:focus-visible,.arr:focus-visible,#mus:focus-visible{outline:3px solid #ad1457;outline-offset:3px}
+.fl{position:fixed;top:-40px;pointer-events:none;animation:fall linear forwards;z-index:3}
+@keyframes fall{to{transform:translateY(115vh) rotate(540deg)}}
+.up{bottom:-80px;top:auto;animation-name:rise}
+@keyframes rise{to{transform:translateY(-120vh) translateX(30px)}}
+.balloon{width:46px;height:58px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%}
+.balloon::after{content:"";position:absolute;left:50%;top:100%;width:1px;height:40px;background:#0004}
+/* memories */
+.mem h2{font-size:clamp(2.2rem,8vw,3.4rem);color:var(--dk);margin-bottom:18px}
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;max-width:900px;padding:14px 8vw;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.mc{flex:0 0 min(78vw,300px);height:340px;scroll-snap-align:center;border-radius:22px;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:10px;color:#fff;text-shadow:0 2px 8px #0008;box-shadow:0 14px 34px rgba(173,20,87,.3)}
+.mc i{font-style:normal;font-size:2.6rem;font-family:Georgia,serif}
+.mc p{font-family:"Marck Script",cursive;font-size:1.7rem;line-height:1.2}
+.nav{display:flex;gap:14px;align-items:center;margin:14px 0 18px}
+.arr{width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--dk);font-size:1.3rem;cursor:pointer;box-shadow:0 6px 16px #ad145733}
+#mus{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:12px;width:46px;height:46px;border-radius:50%;border:0;background:#ffffffaa;font-size:1.2rem;cursor:pointer;z-index:20;display:none}
+.mirror{width:min(72vw,300px);aspect-ratio:1;border-radius:26px;background:linear-gradient(135deg,#f8bbd0,#d1c4e9);border:6px solid #fff;box-shadow:0 0 0 3px var(--pk2),0 20px 40px #ad145744;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:600 1.05rem Montserrat;color:var(--dk);animation:flo 3s ease-in-out infinite}
+@keyframes flo{50%{transform:translateY(-10px)}}
+/* cake */
+.cake{position:relative;width:240px;height:230px;margin:70px auto 20px;cursor:pointer}
+.ly{position:absolute;left:50%;transform:translateX(-50%);border-radius:12px 12px 6px 6px;box-shadow:inset 0 -8px 0 #0002}
+.l1{bottom:0;width:240px;height:70px;background:#f06292}.l2{bottom:70px;width:180px;height:60px;background:#f8bbd0}.l3{bottom:130px;width:120px;height:50px;background:#fff0f5}
+.l1::before,.l2::before,.l3::before{content:"";position:absolute;inset:0 0 auto;height:14px;border-radius:12px 12px 20px 20px;background:#fff}
+.can{position:absolute;bottom:180px;left:50%;width:10px;height:44px;margin-left:-5px;background:repeating-linear-gradient(#fff 0 8px,#4fc3f7 8px 16px);border-radius:3px}
+.fm{position:absolute;top:-26px;left:50%;width:16px;height:26px;margin-left:-8px;background:radial-gradient(#fff 15%,#ffb300 50%,#ff5722);border-radius:50% 50% 50% 50%/65% 65% 35% 35%;transform-origin:50% 100%;animation:fk .35s infinite alternate}
+@keyframes fk{to{transform:scale(1.15,.9) rotate(4deg)}}
+.out .fm{display:none}
+.hint{font-weight:600;color:var(--dk);animation:flo 2s infinite}
+/* lights */
+.dkt{font-family:"Marck Script",cursive;font-size:clamp(2.4rem,9vw,4rem);color:#fff9;margin-bottom:30px}
+.ban{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);background:linear-gradient(90deg,#e91e63,#9c27b0,#e91e63);color:#fff;padding:12px 22px;border-radius:18px;font:400 clamp(1.2rem,5vw,2rem) "Marck Script",cursive;z-index:10;width:max-content;max-width:94vw}
+.paper{background:#fffaf3;border-radius:24px;padding:28px 24px;max-width:600px;width:100%;max-height:78vh;overflow-y:auto;text-align:left;box-shadow:0 24px 60px #0003;z-index:9;position:relative;margin-top:50px}
+.paper h2{color:#7b1fa2;font-size:2.2rem;text-align:center;margin-bottom:12px}
+.paper p{margin-bottom:12px;line-height:1.7;font-size:1rem}
+.paper .sg{font-family:"Marck Script",cursive;font-size:1.6rem;color:var(--dk);text-align:center}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+</style>
+</head>
+<body>
+<audio id="dev" src="memory-ru.mp3" loop></audio>
+<audio id="hb" src="happy-birthday-ru.mp3" loop></audio>
+<audio id="cl" src="clap.mp3"></audio>
+<button id="mus" aria-label="Музыка">🎵</button>
+
+<section class="scr on" id="s0">
+  <div class="card">
+    <h1>С днём рождения, мамочка! 🎂</h1>
+    <div class="sub">Дорогая Анна, моя любимая мама</div>
+    <div class="msg">Я приготовила для тебя маленький сюрприз. Он сделан с огромной любовью. 💕</div>
+    <button class="btn" id="b0">Открыть сюрприз 💖</button>
+  </div>
+</section>
+
+<section class="scr mem" id="s1">
+  <h2>Зеркало воспоминаний</h2>
+  <div id="mirror" class="mirror" role="button" tabindex="0"><span style="font-size:3.4rem">💕</span>Нажми, чтобы открыть</div>
+  <div id="car" style="display:none;width:100%;flex-direction:column;align-items:center">
+    <div class="track" id="trk"></div>
+    <div class="nav"><button class="arr" id="pv" aria-label="Назад">←</button><button class="arr" id="nx" aria-label="Вперёд">→</button></div>
+    <button class="btn" id="b1">Дальше: торт ➡️</button>
+  </div>
+</section>
+
+<section class="scr" id="s2">
+  <h2 style="font-size:clamp(2.4rem,9vw,3.6rem);color:var(--dk)">Давай праздновать! 🎂</h2>
+  <div class="cake" id="cake" role="button" tabindex="0" aria-label="Задуй свечу">
+    <div class="ly l1"></div><div class="ly l2"></div><div class="ly l3"></div>
+    <div class="can"><div class="fm"></div></div>
+  </div>
+  <div class="hint" id="hint">Нажми на торт, чтобы задуть свечу!</div>
+  <button class="btn" id="b2" style="display:none;margin-top:18px">Дальше ➡️</button>
+</section>
+
+<section class="scr" id="s3">
+  <div id="dk">
+    <div class="dkt">Пусть станет светло</div>
+    <button class="btn" id="b3">Включить свет ✨</button>
+  </div>
+  <div id="lt" style="display:none;width:100%;flex-direction:column;align-items:center">
+    <div class="ban">🎉 С днём рождения, Анна! 🎉</div>
+    <div class="paper">
+      <h2>Дорогая мамочка!</h2>
+      <p>С днём рождения тебя! Ты самый родной человек в моей жизни. Ты учила меня быть добрее, сильнее и никогда не сдаваться. Всё хорошее, что есть во мне, — от тебя.</p>
+      <p>Спасибо за твою заботу, за тёплые слова и за веру в меня, даже когда я сама в себя не верила. Твои руки — самое тёплое место на свете.</p>
+      <p>Желаю тебе крепкого здоровья, спокойных и счастливых дней, радости от каждой мелочи и чтобы все твои мечты сбывались. Пусть рядом всегда будут те, кто тебя любит, а я буду рядом всегда.</p>
+      <p>Я тебя очень люблю!</p>
+      <div class="sg">Твоя дочь Саша 💕</div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},D=$("dev"),H=$("hb"),C=$("cl");
+function go(n){document.querySelectorAll(".scr").forEach(function(s,i){s.classList.toggle("on",i===n)})}
+function fall(cls,css,life){var e=document.createElement("div");e.className="fl "+cls;e.style.cssText=css;document.body.appendChild(e);setTimeout(function(){e.remove()},life)}
+var cols=["#e91e63","#f8bbd0","#ffd54f","#4fc3f7","#81c784","#ba68c8","#ff8a65"];
+function rc(){return cols[Math.floor(Math.random()*cols.length)]}
+function conf(n){for(var i=0;i<n;i++)setTimeout(function(){var s=6+Math.random()*8;fall("","left:"+Math.random()*100+"vw;width:"+s+"px;height:"+s+"px;background:"+rc()+";border-radius:"+(Math.random()>.5?"50%":"2px")+";animation-duration:"+(3+Math.random()*3)+"s",7000)},i*40)}
+function bal(n){for(var i=0;i<n;i++)setTimeout(function(){fall("up balloon","left:"+Math.random()*90+"vw;background:"+rc()+";animation-duration:"+(5+Math.random()*4)+"s",10000)},i*220)}
+
+$("b0").onclick=function(){go(1)};
+
+// memories
+var M=[["🤍","Мы с тобой","Самые счастливые моменты — рядом с тобой."],["😊","Наши улыбки","Мы смеёмся одинаково, и это лучшее на свете."],["🤗","Твои объятия","Рядом с тобой любые тревоги уходят."],["🏡","Наше время","Каждая минута с тобой — подарок."],["🌸","Моя мамочка","Самая красивая, добрая и любимая."]],
+g=["#e91e63,#f48fb1","#7e57c2,#b39ddb","#26a69a,#80cbc4","#fb8c00,#ffcc80","#d81b60,#f06292"],T=$("trk");
+M.forEach(function(m,i){var d=document.createElement("div");d.className="mc";d.style.background="linear-gradient(transparent 40%,rgba(0,0,0,.6)),url(pic"+(i+1)+".jpg) center 30%/cover,linear-gradient(145deg,"+g[i]+")";d.innerHTML="<i>"+m[0]+"</i><p>"+m[1]+"</p><span>"+m[2]+"</span>";T.appendChild(d)});
+function open(){var m=$("mirror");if(m.style.display==="none")return;m.style.display="none";$("car").style.display="flex";$("mus").style.display="block";D.play().catch(function(){})}
+$("mirror").onclick=open;$("mirror").onkeydown=function(e){if(e.key==="Enter"||e.key===" ")open()};
+$("pv").onclick=function(){T.scrollBy({left:-300,behavior:"smooth"})};
+$("nx").onclick=function(){T.scrollBy({left:300,behavior:"smooth"})};
+$("mus").onclick=function(){var a=D.paused&&H.paused?(go2.cur||D):(go2.cur||D);if(a.paused){a.play();$("mus").textContent="🎵"}else{a.pause();$("mus").textContent="🔇"}};
+var go2={cur:D};
+$("b1").onclick=function(){D.pause();go2.cur=H;go(2)};
+
+// cake
+var done=false;
+function blow(){if(done)return;done=true;$("cake").classList.add("out");$("hint").style.display="none";H.currentTime=0;H.play().catch(function(){});
+ setTimeout(function(){C.play().catch(function(){})},500);conf(120);bal(14);setTimeout(function(){$("b2").style.display="inline-block"},1800)}
+$("cake").onclick=blow;$("cake").onkeydown=function(e){if(e.key==="Enter"||e.key===" ")blow()};
+$("b2").onclick=function(){document.body.className="dark";go(3)};
+
+// lights
+$("b3").onclick=function(){document.body.className="sky";$("dk").style.display="none";$("lt").style.display="flex";conf(80);bal(10);
+ setInterval(function(){conf(10)},1500);setInterval(function(){bal(2)},2500)};
+})();
+</script>
+</body>
+</html>
